@@ -1,0 +1,49 @@
+
+
+
+                                         DESIGN PATTERN
+                                         --------------
+
+Design patterns are the well proved solution of commonly occurring problems in software design.
+Design patterns represents and idea.
+
+categorization design patterns
+-------------------------------
+
+1 . creation design pattern
+            .Factory pattern
+            .Builder pattern
+            .Singleton pattern
+
+
+2 . structural design pattern
+            .Proxy pattern
+            .Adaptor patter
+
+3 . Behavioral design pattern
+            .Observer pattern
+            .State Patter
+            .iterator pattern
+
+
+Cristopher  Alexander was the first person who invented all the above design pattern in 1977.
+But later the Gang of four - Design pattern ,element of reusable object - oriented software book was written
+by group of four person named as Erich Gamma , Richard helm , Ralph Johnson and John Vlissides in 1995.
+
+
+
+
+
+1.SIngle Design Pattern
+------------------------
+->Reflection Api to break singleton pattern
+->solution if object is there throw wexception from inside constructor 
+->use enum
+
+
+2.Factory Design Pattern
+------------------------
+where there is superclass and multiple subclass and we want to get object of subclass based on input and requirement.
+Thene we create factory class which takes the responsibility of creating object oc class based on input.
+
+Advantages = focus on creating object for interface rather the implementation. and loose coupling.

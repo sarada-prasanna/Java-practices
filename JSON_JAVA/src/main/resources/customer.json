@@ -1,0 +1,15 @@
+{
+  "fname" : "sarada",
+  "lname" : "gudu",
+  "address" : "bbsr",
+  "order" : {
+    "oid" : 12345,
+    "name" : "mobile",
+    "delivered" : true,
+    "desc" : "good",
+    "product" : {
+      "item" : "mobile phone",
+      "price" : 50000.0
+    }
+  }
+}
